@@ -1,0 +1,344 @@
+<%- include('partials/header') %>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="https://software.nachits.com/index.php/login" target="_blank" rel="noopener noreferrer">Our Drive &rarr;</a>
+  <a href="#services" onclick="toggleMenu()">Our Services</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#process" onclick="toggleMenu()">Process</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</div>
+
+<!-- Apple-Style Centered Hero -->
+<section class="hero" id="home">
+  <div class="hero-container reveal">
+    <span class="hero-eyebrow">Enterprise &amp; Home IT</span>
+    <h1 class="hero-title"><span class="typing-text" id="heroTyping"></span><span class="typing-cursor">|</span></h1>
+    <p class="hero-tagline"><span class="typing-text" id="taglineTyping"></span></p>
+    <p class="hero-desc hero-after-typing">We design, deploy, and support world-class IT infrastructure for homes and businesses across Tamil Nadu &mdash; cloud, servers, remote support and more, starting at just &#8377;1,000.</p>
+    
+    <div class="hero-btns hero-after-typing">
+      <a href="#contact" class="btn-p">Get Support</a>
+      <a href="tel:+919655133334" class="btn-g">Call +91 96551 33334 &rarr;</a>
+    </div>
+
+    <!-- Minimalist Stats ribbon -->
+    <div class="hero-stats hero-after-typing">
+      <div class="hst"><span class="hst-n">400+</span><span class="hst-l">Home Users</span></div>
+      <div class="hst"><span class="hst-n">100+</span><span class="hst-l">SME Clients</span></div>
+      <div class="hst"><span class="hst-n">30%</span><span class="hst-l">Cost Saved</span></div>
+      <div class="hst"><span class="hst-n">1000+</span><span class="hst-l">Projects</span></div>
+    </div>
+  </div>
+
+  <!-- Horizontal categories list (Store category layout style) -->
+  <div class="store-grid-container reveal hero-after-typing">
+    <h2 class="store-grid-title">Our Services</h2>
+    <div id="gadgetSlider" class="store-grid">
+      <!-- 1. Computers -->
+      <div class="gcard gactive" data-gi="0">
+        <div class="gcard-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="14" rx="2" />
+            <line x1="8" y1="20" x2="16" y2="20" />
+            <line x1="12" y1="18" x2="12" y2="20" />
+          </svg>
+        </div>
+        <div class="gcard-info">
+          <div class="gcard-name">Computers</div>
+          <div class="gcard-spec">Laptops, Desktops, &amp; All-in-Ones</div>
+        </div>
+      </div>
+      <!-- 2. Servers -->
+      <div class="gcard" data-gi="1">
+        <div class="gcard-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="8" rx="2" />
+            <rect x="2" y="14" width="20" height="8" rx="2" />
+            <line x1="6" y1="6" x2="6.01" y2="6" stroke-width="3" />
+            <line x1="6" y1="18" x2="6.01" y2="18" stroke-width="3" />
+          </svg>
+        </div>
+        <div class="gcard-info">
+          <div class="gcard-name">Servers &amp; NAS</div>
+          <div class="gcard-spec">Tower, Rack &amp; Backup storage</div>
+        </div>
+      </div>
+      <!-- 3. CCTV -->
+      <div class="gcard" data-gi="2">
+        <div class="gcard-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 7l-7 5 7 5V7z" />
+            <rect x="1" y="5" width="15" height="14" rx="2" />
+          </svg>
+        </div>
+        <div class="gcard-info">
+          <div class="gcard-name">CCTV Security</div>
+          <div class="gcard-spec">IP Cameras &amp; Access Control</div>
+        </div>
+      </div>
+      <!-- 4. Networking -->
+      <div class="gcard" data-gi="3">
+        <div class="gcard-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="14" width="20" height="8" rx="2" />
+            <line x1="6" y1="2" x2="6" y2="6" />
+            <line x1="18" y1="2" x2="18" y2="6" />
+            <path d="M2 6h20M6 6a6 6 0 0 0 12 0" />
+          </svg>
+        </div>
+        <div class="gcard-info">
+          <div class="gcard-name">Networking</div>
+          <div class="gcard-spec">LAN, Wi-Fi, Routers &amp; Firewalls</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Grid -->
+<section id="services">
+  <div class="container reveal">
+    <span class="section-tag">Operational Capabilities</span>
+    <h2 class="section-title">Architected for scale. Managed for performance.</h2>
+    <p class="section-sub">Over a decade of component-level diagnostic and infrastructure engineering experience, deployed with standardized operational methodologies.</p>
+    
+    <div class="services-grid">
+      <!-- 01 Cloud Solutions -->
+      <div class="svc">
+        <div class="svc-n">01</div>
+        <h3>Cloud Computing &amp; Orchestration</h3>
+        <p>Architect, migrate, and orchestrate high-availability server infrastructures on AWS and Microsoft Azure with enterprise security protocols.</p>
+        <span class="svc-chip">Azure &amp; AWS</span>
+      </div>
+      <!-- 02 Data Migration -->
+      <div class="svc">
+        <div class="svc-n">02</div>
+        <h3>Enterprise Data Migration</h3>
+        <p>Securely transport database assets and transactional records to cloud repositories with zero operational service interruption.</p>
+        <span class="svc-chip">Zero Downtime</span>
+      </div>
+      <!-- 03 Remote IT Support -->
+      <div class="svc">
+        <div class="svc-n">03</div>
+        <h3>Managed Helpdesk &amp; Diagnostic Patches</h3>
+        <p>Proactive remote support operations providing 24/7 diagnosis, endpoint patching, and configuration management.</p>
+        <span class="svc-chip">24/7 Operations</span>
+      </div>
+      <!-- 04 Office 365 Setup -->
+      <div class="svc">
+        <div class="svc-n">04</div>
+        <h3>Microsoft 365 Tenant Integration</h3>
+        <p>Provision active directory integration, cloud mailbox migration, compliance rules, and console governance controls.</p>
+        <span class="svc-chip">Microsoft 365</span>
+      </div>
+      <!-- 05 Server Setup -->
+      <div class="svc">
+        <div class="svc-n">05</div>
+        <h3>Hybrid &amp; On-Premise Servers</h3>
+        <p>Design, deploy, and manage physical virtualization hypervisors (VMware/Hyper-V) and domain controller systems.</p>
+        <span class="svc-chip">Linux &amp; Windows</span>
+      </div>
+      <!-- 06 IT Strategy -->
+      <div class="svc">
+        <div class="svc-n">06</div>
+        <h3>IT Strategy &amp; Virtual CIO</h3>
+        <p>Conduct compliance audits, infrastructure mapping, lifecycle planning, and resource consolidation reviews.</p>
+        <span class="svc-chip">Optimize Overhead</span>
+      </div>
+      <!-- 07 PC & Mac Repair -->
+      <div class="svc">
+        <div class="svc-n">07</div>
+        <h3>Precision Component Engineering</h3>
+        <p>In-house logic board diagnostics, liquid spill remediation, and component replacement for corporate devices.</p>
+        <span class="svc-chip">Diagnostics Lab</span>
+      </div>
+      <!-- 08 Virus Cleanup -->
+      <div class="svc">
+        <div class="svc-n">08</div>
+        <h3>Malware Forensics &amp; Endpoint Protection</h3>
+        <p>Isolate and eliminate advanced threat vectors, harden client endpoints, and optimize system speed parameters.</p>
+        <span class="svc-chip">Endpoint Security</span>
+      </div>
+      <!-- 09 Refurbished Tech -->
+      <div class="svc">
+        <div class="svc-n">09</div>
+        <h3>Hardware Lifecycle Procurement</h3>
+        <p>Procure certified pre-owned enterprise laptops, desktops, and network nodes with warranties and testing.</p>
+        <span class="svc-chip">Certified Sales</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+  <div class="container reveal">
+    <div class="about-wrap">
+      <div class="about-content">
+        <span class="section-tag">Our History</span>
+        <h2 class="section-title">Built on integrity. <br>Driven by execution.</h2>
+        <p class="section-sub">Established in 2019, NACH IT Services is a trusted provider of enterprise IT configurations and computer component engineering, operating from our Ambattur operations center.</p>
+        
+        <ul class="about-list">
+          <li>
+            <div class="ack"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg></div>
+            <span>Diagnostics done completely in-house to guarantee client data confidentiality and prompt dispatch.</span>
+          </li>
+          <li>
+            <div class="ack"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg></div>
+            <span>Servicing over 400 residential clients and 100 enterprise organizations across Tamil Nadu.</span>
+          </li>
+          <li>
+            <div class="ack"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg></div>
+            <span>Superb service quality confirmed by client satisfaction metrics.</span>
+          </li>
+        </ul>
+
+        <div class="about-chips">
+          <span class="about-chip">Cloud Solutions</span>
+          <span class="about-chip">Managed Support</span>
+          <span class="about-chip">Component Repair</span>
+          <span class="about-chip">Threat Remediation</span>
+          <span class="about-chip">Infrastructure AMC</span>
+          <span class="about-chip">Corporate Networks</span>
+        </div>
+      </div>
+      
+      <div class="about-visual">
+        <div class="glass-photo">
+          <span class="photo-badge">Chennai, TN</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Process Section -->
+<section id="process">
+  <div class="container reveal">
+    <div class="centered-header">
+      <span class="section-tag">Operational Framework</span>
+      <h2 class="section-title">A disciplined lifecycle for IT execution.</h2>
+      <p class="section-sub">From architectural assessment to proactive management, we deploy a standard 4-step framework.</p>
+    </div>
+
+    <div class="proc-grid">
+      <div class="proc-step">
+        <span class="proc-num">01</span>
+        <h3>Audit &amp; Assessment</h3>
+        <p>We inventory client physical assets, network topologies, and security postures to map critical vulnerabilities.</p>
+      </div>
+      <div class="proc-step">
+        <span class="proc-num">02</span>
+        <h3>Design &amp; Architecture</h3>
+        <p>Our network engineers draft custom blueprints specifying backup topology and cloud computing capacities.</p>
+      </div>
+      <div class="proc-step">
+        <span class="proc-num">03</span>
+        <h3>Deployment &amp; Execution</h3>
+        <p>We deploy the engineered environment with structured migration scripts to prevent business downtime.</p>
+      </div>
+      <div class="proc-step">
+        <span class="proc-num">04</span>
+        <h3>Management &amp; Optimization</h3>
+        <p>Post-cutover, we continuously monitor endpoints, push patches, and adjust parameters for peak speeds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <div class="container reveal">
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Let's build something <br>great together.</h2>
+        <p class="section-sub">Have an IT challenge or need an AMC estimate? Drop us a line or call our local support office directly.</p>
+        
+        <div class="cdets">
+          <div class="cdet">
+            <div class="cdi">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.61a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+            </div>
+            <div>
+              <div class="cdl">Phone</div>
+              <div class="cdv">+91 96551 33334</div>
+            </div>
+          </div>
+          <div class="cdet">
+            <div class="cdi">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></svg>
+            </div>
+            <div>
+              <div class="cdl">Email</div>
+              <div class="cdv">info@nachits.com</div>
+            </div>
+          </div>
+          <div class="cdet">
+            <div class="cdi">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+            </div>
+            <div>
+              <div class="cdl">Office Address</div>
+              <div class="cdv">Ambattur, Chennai &mdash; 600053</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cform">
+        <div class="form-title">Send us a Message</div>
+        <p class="form-sub">Our local technicians typically reply within 2 business hours.</p>
+        
+        <div class="form-row">
+          <div class="fg">
+            <label for="fname">Full Name</label>
+            <input type="text" id="fname" placeholder="Ravi Kumar" required />
+          </div>
+          <div class="fg">
+            <label for="fphone">Phone Number</label>
+            <input type="tel" id="fphone" placeholder="+91 98765 43210" />
+          </div>
+        </div>
+        
+        <div class="fg">
+          <label for="femail">Email Address</label>
+          <input type="email" id="femail" placeholder="ravi@yourcompany.com" required />
+        </div>
+        
+        <div class="fg">
+          <label for="fcompany">Company (Optional)</label>
+          <input type="text" id="fcompany" placeholder="Your Company Name" />
+        </div>
+
+        <div class="fg">
+          <label for="fservice">Service Needed</label>
+          <select id="fservice" required>
+            <option value="" disabled selected>Select a Service</option>
+            <option>Cloud Computing</option>
+            <option>Data Migration</option>
+            <option>Remote IT Support</option>
+            <option>Office 365 Setup</option>
+            <option>Server Setup &amp; Management</option>
+            <option>IT Strategy &amp; Consulting</option>
+            <option>PC &amp; Mac Hardware Repair</option>
+            <option>Virus Cleanup &amp; OS Optimization</option>
+            <option>Refurbished Tech Shop</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="fg">
+          <label for="fmessage">Message Details</label>
+          <textarea id="fmessage" placeholder="Describe your IT challenge or requirement..." required></textarea>
+        </div>
+
+        <button class="fsub" onclick="submitForm()">Send Message</button>
+        <div class="form-ok" id="formOk">Message sent successfully! We will get back to you shortly.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

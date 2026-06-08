@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1780198559200,
+    "name": "Test User",
+    "email": "test@nachits.com",
+    "phone": "9876543210",
+    "service": "PC & Mac Hardware Repair",
+    "company": "Nachits Test Co",
+    "message": "Hello, this is a test message to verify the Node.js Express server backend database logger!",
+    "date": "31/5/2026, 9:05:59 am"
+  }
+]
